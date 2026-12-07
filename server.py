@@ -1177,7 +1177,7 @@ mcp = MCPServer(
         "OpenAlex), then Sci-Net, then Sci-Hub. When a result starts with 'ACTION NEEDED', "
         "pass the request on to the user and wait for them before retrying. Fully standalone (does not "
         "require Gefyra or Vashira), but part of the broader Vashira (https://vashira.org/) research "
-        "ecosystem. Concept & Développement par **\"Le Rafael\"** 😎 @ [Ram0nes.com](https://ram0nes.com)"
+        "ecosystem. Concept & Développement par **\"Le Rafael\"** 😎 @ [RamonesInnovations.com](https://ramonesinnovations.com)"
     ),
 )
 
